@@ -7,4 +7,5 @@ Este proyecto es una aplicación para gestionar un parqueadero
 
 
 Desarrollado por : David Santiago Bernal Vargas (semestre 4).
+
 Asesorado por: MS Giovanni Briceño.
